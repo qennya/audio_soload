@@ -80,14 +80,14 @@ class _MyHomePageState extends State<MyHomePage> {
             _gap,
             OutlinedButton(
               onPressed: () {
-                //widget.audioController.startMusic();
+                widget.audioController.startMusic();
               },
               child: const Text('Start Music'),
             ),
             _gap,
             OutlinedButton(
               onPressed: () {
-                //widget.audioController.fadeOutMusic();
+                widget.audioController.fadeOutMusic();
               },
               child: const Text('Fade Out Music'),
             ),
