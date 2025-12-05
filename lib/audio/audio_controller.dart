@@ -62,4 +62,16 @@ class AudioController {
   void dispose() {
     _soloud?.deinit();
   }
+
+  void applyFilter() {
+    _soloud!.filters.freeverbFilter.activate();
+    _soloud!.filters.freeverbFilter.wet.value = 0.2;
+    _soloud!.filters.freeverbFilter.roomSize.value = 0.9;
+  }
+
+  void removeFilter() {
+    _soloud!.filters.freeverbFilter.deactivate();
+  }
+
 }
+

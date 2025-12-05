@@ -103,9 +103,9 @@ class _MyHomePageState extends State<MyHomePage> {
                       filterApplied = value!;
                     });
                     if (filterApplied) {
-                      //widget.audioController.applyFilter();
+                      widget.audioController.applyFilter();
                     } else {
-                      //widget.audioController.removeFilter();
+                      widget.audioController.removeFilter();
                     }
                   },
                 ),
